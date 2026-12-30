@@ -71,7 +71,7 @@ class foreverprogress_portal extends portal_generic {
 	public function output() {
 		$imagepath = $this->server_path.'portal/foreverprogress/media/images/';
 
-		$out = "<table style='width:240px;'>";
+		$out = "<table style='width:100%;'>";
 		foreach(self::$raids as $key => $raid){
 			$status = (string)$this->config($key);
 
